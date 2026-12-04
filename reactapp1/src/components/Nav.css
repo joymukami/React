@@ -1,0 +1,24 @@
+.navBar {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 40px;
+    background-color: deeppink;
+}
+.logo{
+    width: 150px;
+    height: auto;
+}
+.topMenu{
+    display: flex;
+    list-style: none;
+    gap: 30px;
+    font-size: 1.1rem;
+    color: azure;
+
+}
+.links{
+    text-decoration: none;
+    color: white;
+    font-size: 18px;
+    font-weight: 500;
+}

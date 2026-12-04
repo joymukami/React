@@ -1,0 +1,23 @@
+.banner{
+    background-image: url('../assets/banner.jpeg');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    text-align: center;
+    height: 600px;
+}
+.bannerText{
+    background-color: rgba(251, 2, 139, 0.6);
+    color: white;
+    padding: 30px;
+    text-align: center;
+}
+.banner h1{
+    color: white;
+    font-size: 48px;
+
+}

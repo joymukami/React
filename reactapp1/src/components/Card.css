@@ -1,0 +1,39 @@
+.card{
+    width: 280px;
+    height: 300px;
+    background-color: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0,0,0, 0.1);
+}
+.cardImage{
+    width: 100%;
+    height: 140px;
+    object-fit: cover ;
+}
+.cardContent{
+     padding: 20px;
+     display: flex;
+     flex-direction: column;
+     align-items: center; /* Centers title, description, and button */
+     gap: 12px; /* Uniform spacing between elements */
+     color: #333333;
+
+}
+.cardContent h3{
+    margin: 0;
+    color: #222222;
+    font-size: 1.25rem;
+}
+
+.cardContent button {
+  background-color: #c02860;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background-color 0.2s ease;
+}
+
